@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bebe, will you be my Valentine? 💘</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="card">
+    <div class="badge">💌 Valentine Invite</div>
+    <h1>Bebe, will you be my Valentine <span class="highlight">today</span>? 💘</h1>
+    <p class="subtitle">Bebe, please say yes 🥺👉👈</p>
+
+    <div class="photo-box">
+      <div class="emoji">🧸🌹🍫</div>
+      <div class="tiny">A cute little page just for you, Bebe</div>
+    </div>
+
+    <div class="playground" id="playground">
+      <button id="yesBtn" class="btn yes">YES 💕</button>
+      <button id="noBtn" class="btn no">NO 😤</button>
+    </div>
+
+    <div class="note" id="note">
+      <div class="note-title">Little note ✨</div>
+      <div id="noteText">Hover/click NO and watch it run 😆</div>
+    </div>
+
+    <footer class="footer">
+      <span>Made with love 🫶</span>
+    </footer>
+  </main>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-content">
+      <div class="modal-title">YAYYYYY!!! 💞</div>
+      <p id="yesMessage">
+        Bebe said YES! 🌸<br/>
+        Date tayo ngayon! 🥰
+      </p>
+
+      <div class="proof" id="proofBox">
+        <div class="proof-title">Proof / Screenshot this 📸</div>
+        <div class="proof-body" id="proofText"></div>
+      </div>
+
+      <button class="btn close" id="closeModal">OKAY 😘</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
